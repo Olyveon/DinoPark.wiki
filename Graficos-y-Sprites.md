@@ -1,3 +1,4 @@
+## Tips y consejos
 Para agregar imagenes para los edificios tenemos que tener cuenta varias cosas, para empezar: el tamaño base utilizado para los sprites de los edificios y los terrenos es de 256x144px cuando hagamos un edificio intentar que se atengan a estas dimensiones
 
 El tilemap es donde se maneja toda la parte grafica de cuadricula y otras propiedades, cuando intentemos agregar terreno o algo que querremos que se pueda construir encima lo haremos en la Layer 0 y cualquier elemento grafico que queremos que 1. se muestre por encima del terreno y 2. que obstruya los edificios se pondra en la Layer 1
