@@ -9,4 +9,4 @@ El tilemap es donde se maneja toda la parte grafica de cuadricula y otras propie
 En el archivo llamado standard_buildings.png hay una parte que esta vacia
 ![imagen](https://github.com/user-attachments/assets/3abe95c6-84dc-4660-922d-58cd9751cab3)
 
-esta parte se usa para definir donde estan los edificios NO MODIFICAR DE NINGUNA MANERA sin consulta previa
+esta parte se usa para definir donde estan los edificios, NO MODIFICAR DE NINGUNA MANERA sin consulta previa
