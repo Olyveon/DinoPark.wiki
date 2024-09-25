@@ -1,1 +1,1 @@
-Welcome to the DinoPark wiki!
+Esta es una pagina para la documentación del proyecto DinoPark, esta trata de centrarse en cosas especificas para el proyecto para mayor informacion sobre godot referirse a la [Documentacion Oficial de Godot](https://docs.godotengine.org/es/4.x/)
