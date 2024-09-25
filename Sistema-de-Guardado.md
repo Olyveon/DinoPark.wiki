@@ -1,0 +1,2 @@
+El sistema de guardado de juego de hizo en base a este tutorial de youtube, en caso de querer agregar algo al sistema lo recomendado es revisar el video para saber como
+[Link Video](https://youtu.be/43BZsLZheA4?si=5jRydzrr8wGDW9E-)
