@@ -11,3 +11,6 @@ En el archivo llamado standard_buildings.png hay una parte que esta vacia
 ![imagen](https://github.com/user-attachments/assets/3abe95c6-84dc-4660-922d-58cd9751cab3)
 
 esta parte se usa para definir donde estan los edificios, NO MODIFICAR DE NINGUNA MANERA sin consulta previa
+
+## Temas 
+Los temas o themes son la forma de modificar el aspecto grafico de botones, ventanas, etc. recomendable revisar un tutorial para familiarizarse con las bases de esta caracteristica de godot
